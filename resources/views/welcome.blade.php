@@ -1,133 +1,54 @@
-<!DOCTYPE html>
-<html>
 
+<!DOCTYPE html>
+<html lang="th">
 <head>
-    <title>Workshop#HTML-FORM</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/mycss.css"/>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>แนะนำตัวเอง</title>
 </head>
 <body>
-    <style>
-        body{
-            font-family: "Kanit", sans-serif;
-        }
-        h1 {
-            color: green;
-        }
-    </style>
-    <form action="#" method="get">
-        <table>
-            <thead>
-                <tr>
-                    <th colspan="2">
-                        <h1 style="color: red;">Workshop #HTML-FORM</h1>
-                    </th>
-                </tr>
-            </thead>
-            <tr>
-                <td>
-                    ชื่อ
-                </td>
-                <td>
-                    <input type="text" name="fname" />
-                </td>
-            </tr>
-            <tr>
-                <td>
-                    สกุล
-                </td>
-                <td>
-                    <input type="text" name="lname" />
-                </td>
-            </tr>
-            <tr>
-                <td>
-                    วัน/เดือน/ปีเกิด
-                </td>
-                <td>
-                    <input type="date" name="dob" />
-                </td>
-            </tr>
-            <tr>
-                <td>
-                    อายุ
-                </td>
-                <td>
-                    <input type="number" name="age" />
-                </td>
-            </tr>
-            <tr>
-                <td>
-                    เพศ
-                </td>
-                <td>
-                    <input type="radio" id="radio-m" value="m" name="gender" />
-                    <label for="radio-m">ชาย</label>
-                    <input type="radio" id="radio-f" value="f" name="gender" />
-                    <label for="radio-f">หญิง</label>
-                </td>
-            </tr>
-            <tr>
-                <td>
-                    รูป
-                </td>
-                <td>
-                    <input type="file" name="picture" />
-                </td>
-            </tr>
-            <tr>
-                <td>
-                    ที่อยู่
-                </td>
-                <td>
-                    <textarea rows="5"></textarea>
-                </td>
-            </tr>
-            <tr>
-                <td>
-                    สีที่ชอบ
-                </td>
-                <td>
-                    <select>
-                        <option>สีแดง</option>
-                        <option>สีน้ำเงิน</option>
-                        <option>สีเหลือง</option>
-                        <option>สีเขียว</option>
-                    </select>
-                </td>
-            </tr>
-            <tr>
-                <td>
-                    แนวเพลงที่ชอบ
-                </td>
-                <td>
-                    <input type="radio" id="radio-s1" value="s1" name="song" />
-                    <label for="radio-s1">เพื่อชีวิต</label>
-                    <input type="radio" id="radio-s2" value="s2" name="song" />
-                    <label for="radio-s2">ลูกทุ่ง</label>
-                    <input type="radio" id="radio-s3" value="s3" name="song" />
-                    <label for="radio-s3">อื่นๆ</label>
-                </td>
-            </tr>
-            <tr>
-                <td colspan="2">
-                    <input type="checkbox" id="checkbox-1" name="consent" />
-                    <label for="checkbox-1">ยินยอมให้เก็บข้อมูล</label>
-                </td>
-            </tr>
 
-            <tr>
-                <td>
-                    <input type="reset">
-                </td>
-                <td>
-                    <input type="Submit">
-                </td>
-            </tr>
-        </table>
-    </form>
+    <h1>แนะนำตัวเอง</h1>
+
+    <h2>ข้อมูลส่วนตัว</h2>
+    <p><strong>ชื่อ-นามสกุล:</strong> [ใส่ชื่อ-นามสกุล]</p>
+    <p><strong>ชื่อเล่น:</strong> [ใส่ชื่อเล่น]</p>
+    <p><strong>รหัสนักศึกษา:</strong> 68160116</p>
+    <p><strong>สาขาวิชา:</strong> [ใส่สาขาวิชา]</p>
+    <p><strong>มหาวิทยาลัย:</strong> [ใส่ชื่อมหาวิทยาลัย]</p>
+
+    <h2>เกี่ยวกับฉัน</h2>
+    <p>
+        สวัสดีครับ ผมเป็นนักศึกษาที่สนใจด้านเทคโนโลยี
+        การเขียนโปรแกรม และการพัฒนาเว็บไซต์
+        ผมชอบเรียนรู้สิ่งใหม่ ๆ และพัฒนาทักษะของตัวเองอยู่เสมอ
+    </p>
+
+    <h2>งานอดิเรก</h2>
+    <ul>
+        <li>เล่นเกม</li>
+        <li>ฟังเพลง</li>
+        <li>เขียนโปรแกรม</li>
+        <li>เรียนรู้เทคโนโลยีใหม่ ๆ</li>
+    </ul>
+
+    <h2>ทักษะที่สนใจ</h2>
+    <ol>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>PHP และ Laravel</li>
+    </ol>
+
+    <h2>เป้าหมายในอนาคต</h2>
+    <p>
+        ต้องการพัฒนาความสามารถด้านการเขียนโปรแกรม
+        และนำความรู้ไปสร้างเว็บไซต์หรือแอปพลิเคชันที่สามารถใช้งานได้จริง
+    </p>
+
+    <hr>
+
+    <p>ขอบคุณที่เข้ามาเยี่ยมชมเว็บไซต์แนะนำตัวของผมครับ</p>
+
 </body>
-
 </html>
